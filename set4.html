@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+        <script>
+            const sports = ["soccer", "baseball" , "football", "swimming", "tennis",
+                          "basketball", "volleyball", "golf", "hockey", "cricket"];
+            
+        document.write("First and last sport:<br>");
+        document.write(sports[0]);
+        document.write("<br>");
+        document.write(sports[sports.length - 1]);
+
+
+        let slicedSports = sports.slice(3,6);
+        document.write("<br><br>Sliced sports:<br>");
+        document.write(slicedSports);
+
+
+       document.write("<br>total sports: " + sports.length);
+
+       document.write("<br><br>Modified array:<br>");
+       let numbers = [10, 20, 30, 40, 50];
+       numbers[0] = 100;
+       numbers [4] = 500;
+       document.write(numbers); 
+
+       for (let i = 0; i < numbers.length; i++) {
+        numbers[i] = numbers[i]/2;
+       }
+
+         document.write("<br><br>Modified array using loop:<br>");
+         document.write(numbers);
+
+
+        let vehicles = ["car", "bus", "bike"];
+        vehicles.splice(2, 0, "truck");
+
+        document.write("<br><br>After adding truck:<br>");
+        document.write(vehicles);
+
+        vehicles.shift();
+        document.write("<br><br>After removing first element:<br>");
+        document.write(vehicles);
+
+        let slicedVehicles = vehicles.slice(0,3);
+        document.write("<br><br>Sliced vehicles<br>")
+        document.write(slicedVehicles);
+
+        let merged = vehicles.concat(["boat", "plane"]);
+        document.write("<br><br>Merged array<br>", merged);
+
+        let truckIndex = vehicles.indexOf("truck");
+        if (truckIndex !== -1) {
+            document.write('<br><br>"truck" found at index: ${truckIndex}');
+        } else {
+            document.write('"truck" not found');
+        }
+
+
+        </script>
+
+</body>
+</html>
